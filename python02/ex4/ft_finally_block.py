@@ -9,7 +9,7 @@ class PlantError(GardenError):
 
 
 def water_plant(plant_name: str) -> None:
-    if plant_name != plant_name.capitalize():
+    if not plant_name or plant_name != plant_name.capitalize():
         raise PlantError(f"Invalid plant name to water: '{plant_name}'")
     print(f"Watering {plant_name}: [OK]")
 
@@ -29,16 +29,13 @@ def test_watering_system(plants_list: list[str]) -> None:
 
 def main() -> None:
     print("=== Garden Watering System ===")
-    print()
     print("Testing valid plants...")
     valid_plants = ["Tomato", "Lettuce", "Carrots"]
     test_watering_system(valid_plants)
-    print()
     print("Testing invalid plants...")
     invalid_plants = ["Tomato", "lettuce", "Carrots"]
     test_watering_system(invalid_plants)
-    print()
-    print("Cleanup always happens, even with errors!")
+    print("Cleanup always happens, even with errors")
 
 
 if __name__ == "__main__":

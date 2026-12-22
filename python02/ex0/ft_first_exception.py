@@ -22,7 +22,7 @@ def test_temperature() -> None:
         print(f"Caught input_temperature error: {err}")
 
     print()
-    print("All tests completed program didn't crash!")
+    print("All tests completed - program didn't crash!")
 
 
 def main() -> None:

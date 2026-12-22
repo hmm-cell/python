@@ -38,6 +38,7 @@ def main() -> None:
         print(f"Caught PlantError: {err}")
         print()
 
+    print("Testing WaterError...")
     try:
         test_water_err()
     except WaterError as err:

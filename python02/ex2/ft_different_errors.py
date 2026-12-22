@@ -6,7 +6,7 @@ def garden_operations(operation_number: int) -> None:
     elif operation_number == 2:
         open("/non/existent/file", "r")
     elif operation_number == 3:
-        5 + "plants"
+        print({[]: "plants"})
     else:
         return
 
@@ -34,7 +34,12 @@ def test_error_types() -> None:
         try:
             garden_operations(num)
             print(f"Operation {num}: completed successfully")
-        except (ValueError, ZeroDivisionError, FileNotFoundError, TypeError) as err:
+        except (
+            ValueError,
+            ZeroDivisionError,
+            FileNotFoundError,
+            TypeError
+        ) as err:
             print(f"Operation {num}: caught error -> {err}")
 
     print()
